@@ -5,13 +5,13 @@ const data = {
     {
       name: 'Basir',
       email: 'admin@example.com',
-      password: bcrypt.hashSync('123456'),
+      password: bcrypt.hashSync(process.env.SEED_ADMIN_PASSWORD || 'change-me-admin'),
       isAdmin: true,
     },
     {
       name: 'John',
       email: 'user@example.com',
-      password: bcrypt.hashSync('123456'),
+      password: bcrypt.hashSync(process.env.SEED_USER_PASSWORD || 'change-me-user'),
       isAdmin: false,
     },
   ],
